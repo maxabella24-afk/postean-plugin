@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "postean": {
+      "type": "http",
+      "url": "https://postean.com/mcp"
+    }
+  }
+}
