@@ -41,7 +41,7 @@ reemplazar archivos, aprobar, programar y desprogramar.
 - Ayuda: https://postean.com/ayuda/conector-ia
 - Privacidad: https://postean.com/privacidad
 - Términos: https://postean.com/terminos
-- Soporte: https://postean.com/contacto · contacto@wearetatt.com
+- Soporte: https://postean.com/contacto · contacto@wearetatt.com (Postean lo hace y lo atiende TATT, wearetatt.com)
 
 ## Licencia
 
